@@ -93,3 +93,8 @@ main>section:nth-of-type(3){animation-delay:.1s}
   .card-v3 .card-body{padding:20px}
   .search-field{max-width:none!important;width:100%}
 }
+
+/* Leadership page: fellowships and recognition as separate groups */
+.listing-group+.listing-group{margin-top:64px}
+.listing-group h2{display:flex;align-items:center;gap:12px;margin:0 0 22px;font:600 clamp(26px,3vw,34px)/1.1 'Playfair Display',serif;letter-spacing:-.03em}
+.listing-group h2 span{padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--pink-deep);font:600 12px 'DM Sans',sans-serif;letter-spacing:0}
